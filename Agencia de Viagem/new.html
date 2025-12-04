@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - US Travel Pros</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>US Travel Pros</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home (Ofertas)</a></li>
+                <li><a href="pacotes.html">Pacotes de Viagem</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="new.html">Cadastro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina-cadastro">
+        <section class="form-container">
+            <h2>🖊️ Novo Usuário</h2>
+            <form action="/cadastro" method="post">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email-novo">E-mail:</label>
+                <input type="email" id="email-novo" name="email-novo" required>
+
+                <label for="senha-nova">Senha:</label>
+                <input type="password" id="senha-nova" name="senha-nova" required>
+                
+                <label for="confirma-senha">Confirmar Senha:</label>
+                <input type="password" id="confirma-senha" name="confirma-senha" required>
+
+                <button type="submit">Criar Conta</button>
+            </form>
+            
+            <p>Já é cadastrado? <a href="login.html">Faça login aqui.</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 US Travel Pros. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
